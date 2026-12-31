@@ -102,6 +102,12 @@ button:hover {
     color: #333;
 }
 
+#exporterCSV:not([hidden]) {
+    display: inline-block;
+    margin-top: 15px;
+    color: #a63217;
+}
+
 .explication {
     font-size: 14px;
     font-weight: normal;
