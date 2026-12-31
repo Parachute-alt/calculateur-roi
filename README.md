@@ -11,6 +11,7 @@ En entrant les coûts et les retours attendus, l’outil fournit instantanément
 ---
 
 ## ✨ Fonctionnalités
+- ✅ Après le calcul, téléchargez le fichier `calcul-roi.csv` avec l’investissement, les revenus générés et le ROI en pourcentage.
 - ✅ Calcul clair du ROI : `(Gain - Coût) / Coût * 100`  
 - ✅ Interface conviviale (champs d’entrée/sortie simples)  
 - ✅ Fonctionne pour **un seul projet** ou **plusieurs scénarios**  
